@@ -1,0 +1,11 @@
+streamlit
+langgraph
+langchain
+langchain-openai
+langchain-community
+rank-bm25
+chromadb
+pdfminer.six
+numpy
+httpx
+pypdf
